@@ -8,5 +8,23 @@ namespace CyberHack
         {
             Console.WriteLine("Hello LP!");
         }
+        
+        enum HackTool
+        {
+            BruteForce,
+            Phishing,
+            Backdoor,
+            ZeroDay,
+            AIOverride,
+            QuantumExploit,
+        }
+
+        enum SystemType
+        {
+            CorporateServer,
+            BankDatabase,
+            SmartCityCore,
+            MilitaryAI,
+        }
     }
 }
